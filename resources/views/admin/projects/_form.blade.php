@@ -29,7 +29,7 @@
             />
 
             <div class="row gx-5 mb-7">
-                @include('admin::taxonomies._checkboxes', ['module' => 'projects'])
+                @include('admin.taxonomies._checkboxes', ['module' => 'projects'])
             </div>
 
             <div class="row gx-5">

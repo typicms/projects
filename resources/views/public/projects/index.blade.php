@@ -5,9 +5,9 @@
 >
     <div class="page-body">
         <div class="page-body-container">
-            @include('public::pages._main-content', ['page' => $page])
-            @include('public::files._document-list', ['model' => $page])
-            @include('public::files._image-list', ['model' => $page])
+            @include('public.pages._main-content', ['page' => $page])
+            @include('public.files._document-list', ['model' => $page])
+            @include('public.files._image-list', ['model' => $page])
 
             @if ($categories->count() > 0)
                 <ul class="category-list-list">
