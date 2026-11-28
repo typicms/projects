@@ -48,7 +48,7 @@ final class CategoriesApiController extends BaseApiController
 
     public function destroy(ProjectCategory $category): JsonResponse
     {
-        if ($category->projects->count() > 0) {
+        if ($category->projects->isNotEmpty()) {
             return response()->json(['message' => 'This category cannot be deleted as it contains projects.'], 403);
         }
 
