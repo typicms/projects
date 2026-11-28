@@ -119,10 +119,14 @@ class Project extends Model
     public function url(?string $locale = null): ?string
     {
         $locale ??= app()->getLocale();
-        $slug = (string) $this->translate('slug', $locale);
-        $categorySlug = (string) $this->category->translate('slug', $locale);
+        $slug = $this->translate('slug', $locale);
+        $categorySlug = $this->category->translate('slug', $locale);
 
-        if ($slug === '' || $categorySlug === '') {
+        if (! is_string($slug) || $slug === '') {
+            return null;
+        }
+
+        if (! is_string($categorySlug) || $categorySlug === '') {
             return null;
         }
 

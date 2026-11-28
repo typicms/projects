@@ -95,7 +95,9 @@ class ProjectCategory extends Model implements Sortable
     {
         $locale ??= app()->getLocale();
 
-        return ModuleUrl::item('projects', $this->translate('slug', $locale), $locale);
+        $slug = $this->translate('slug', $locale);
+
+        return ModuleUrl::item('projects', is_string($slug) ? $slug : null, $locale);
     }
 
     public function previewUrl(?string $locale = null): ?string
