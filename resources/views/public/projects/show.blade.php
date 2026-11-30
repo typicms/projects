@@ -13,8 +13,10 @@
             <div class="project-header-container">
                 <div class="project-header-navigator">
                     <div class="items-navigator">
-                        <a class="btn btn-sm btn-solid theme-secondary items-navigator-back" href="{{ ModuleUrl::item('projects', $model->category->slug) }}"
-                            >← {{ $model->category->title }}</a>
+                        <a
+                            class="btn btn-sm btn-solid theme-secondary items-navigator-back"
+                            href="{{ ModuleUrl::item('projects', $model->category->slug) }}"
+                        >← {{ $model->category->title }}</a>
                         <div class="btn-group btn-group-sm items-navigator-previous-next">
                             <a
                                 class="btn btn-solid theme-secondary items-navigator-previous @if (! ($prev = $model->prev($model->category_id))) disabled @endif"
