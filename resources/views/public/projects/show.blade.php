@@ -41,7 +41,7 @@
         </header>
         <div class="project-body">
             @if ($model->summary)
-                <p class="project-summary">{{ $model->summary }}</p>
+                <p class="project-summary">{!! nl2br(e($model->summary)) !!}</p>
             @endif
 
             @if ($model->image)

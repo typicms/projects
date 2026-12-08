@@ -10,7 +10,7 @@
         <div class="project-list-item-info">
             <div class="project-list-item-title">{{ $project->title }}</div>
             @if ($project->summary)
-                <div class="project-list-item-summary">{{ $project->summary }}</div>
+                <div class="project-list-item-summary">{!! nl2br(e($project->summary)) !!}</div>
             @endif
 
             <div class="project-list-item-date"><x-core::date-localized :date="$project->date" /></div>
